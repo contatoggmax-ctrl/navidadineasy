@@ -447,7 +447,7 @@ function selectImg(idx, src) {
   currentImgIndex = idx;
 }
 
-const DEFAULT_CHECKOUT_URL = 'https://easypagoseguro.site/checkouts/cn/hWNKYmW3nx3E2RtwyCBbwlTW/es-ar?_r=AQABQb_SGx1l8KIYapAxjwuAXZ40-RLTpvBtQumSz5mJXljUtg3c&preview_theme_id=190954930269&rctx=AgABQ2dZSTNZQ3doaDRTQmdqbjY2YlpCZww4is-K5ZZhgfOcdtrhA5c';
+const DEFAULT_CHECKOUT_URL = 'https://easypagoseguro.site/checkouts/cn/hWNKaPFPqhdqctDTB0E26JGb/es-ar/information?_r=AQABqn-BmC_G4g2ZyuxIzh1qzotL-NzYUXSoeJ5wHb-NV6mgeabr&preview_theme_id=195088908576&rctx=AgABQ2dZSW9JTDBtU29TQmdpM282clpCZ7pp1L0F4v5FKWtUJUjXPIY';
 
 function scrollToReviews(e) {
   if (e) e.preventDefault();
@@ -1133,7 +1133,7 @@ const PRODUCTS = {
       'https://http2.mlstatic.com/D_NQ_NP_2X_602166-MLA87732839435_072025-F.webp',
       'https://http2.mlstatic.com/D_Q_NP_844686-MLA120947101297_112026-R.webp',
     ],
-    checkoutUrl: 'https://easypagoseguro.site/checkouts/cn/hWNKYmW3nx3E2RtwyCBbwlTW/es-ar?_r=AQABQb_SGx1l8KIYapAxjwuAXZ40-RLTpvBtQumSz5mJXljUtg3c&preview_theme_id=190954930269&rctx=AgABQ2dZSTNZQ3doaDRTQmdqbjY2YlpCZww4is-K5ZZhgfOcdtrhA5c',
+    checkoutUrl: 'https://easypagoseguro.site/checkouts/cn/hWNKaPFPqhdqctDTB0E26JGb/es-ar/information?_r=AQABqn-BmC_G4g2ZyuxIzh1qzotL-NzYUXSoeJ5wHb-NV6mgeabr&preview_theme_id=195088908576&rctx=AgABQ2dZSW9JTDBtU29TQmdpM282clpCZ7pp1L0F4v5FKWtUJUjXPIY',
     description: `
       <div>
         <h3 style="margin-bottom:4px;font-weight:600;color:#1a1a1a">Set Taladro Percutor 20V Total</h3>
