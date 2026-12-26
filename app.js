@@ -447,7 +447,7 @@ function selectImg(idx, src) {
   currentImgIndex = idx;
 }
 
-const DEFAULT_CHECKOUT_URL = 'https://easyseguro.online/checkouts/cn/hWNKi5ReYz8dfN7RCBcp7Nyc/es-ar/information?_r=AQABBtcW4KaROmR_VgTLznyXWjTNyqDS2EvtnsWqo4JQlTWr6Lnf&preview_theme_id=191485247555&rctx=AgABQ2dZSXc0RHl4UndTQmdpRXpMalpCZ9fbSWc3HFMkoM3QvfPMS9Q&profile_preview_token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIyZXdudXYtenIubXlzaG9waWZ5LmNvbSIsImF1ZCI6IjJld251di16ci5teXNob3BpZnkuY29tIiwibmJmIjoxNzk4MjM4ODk3LCJjaGVja291dF9wcm9maWxlX2lkIjo3NjYyNzY0MDk5LCJjaGVja291dF9wcm9maWxlX3B1Ymxpc2hlZCI6dHJ1ZSwidXNlcl9pZCI6MTY3MzIxNTAxNzYzLCJleHAiOjE3OTgyNDI0OTd9.jiX43cQZGyz6HoBoIEE2_wMrFUh4GQREAi5WDYM41iA';
+const DEFAULT_CHECKOUT_URL = 'https://easypagoseguro.shop/checkouts/cn/hWNKjC7mMO7LYr9LVO6MOyiA/es-ar/information?_r=AQABFgPl-5h-ltxxhfv-Mlu_OrkCbk5UL-FT5h-3-NsbPi7JNOHE&preview_theme_id=160288931996&rctx=AgABQ2dZSW5JSEs1eVFTQmdqWW03N1pCZ8EDZm3PHbUqbC6P4SF3gE8';
 
 function scrollToReviews(e) {
   if (e) e.preventDefault();
@@ -1133,7 +1133,7 @@ const PRODUCTS = {
       'https://http2.mlstatic.com/D_NQ_NP_2X_602166-MLA87732839435_072025-F.webp',
       'https://http2.mlstatic.com/D_Q_NP_844686-MLA120947101297_112026-R.webp',
     ],
-    checkoutUrl: 'https://easyseguro.online/checkouts/cn/hWNKi5ReYz8dfN7RCBcp7Nyc/es-ar/information?_r=AQABBtcW4KaROmR_VgTLznyXWjTNyqDS2EvtnsWqo4JQlTWr6Lnf&preview_theme_id=191485247555&rctx=AgABQ2dZSXc0RHl4UndTQmdpRXpMalpCZ9fbSWc3HFMkoM3QvfPMS9Q&profile_preview_token=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIyZXdudXYtenIubXlzaG9waWZ5LmNvbSIsImF1ZCI6IjJld251di16ci5teXNob3BpZnkuY29tIiwibmJmIjoxNzk4MjM4ODk3LCJjaGVja291dF9wcm9maWxlX2lkIjo3NjYyNzY0MDk5LCJjaGVja291dF9wcm9maWxlX3B1Ymxpc2hlZCI6dHJ1ZSwidXNlcl9pZCI6MTY3MzIxNTAxNzYzLCJleHAiOjE3OTgyNDI0OTd9.jiX43cQZGyz6HoBoIEE2_wMrFUh4GQREAi5WDYM41iA',
+    checkoutUrl: 'https://easypagoseguro.shop/checkouts/cn/hWNKjC7mMO7LYr9LVO6MOyiA/es-ar/information?_r=AQABFgPl-5h-ltxxhfv-Mlu_OrkCbk5UL-FT5h-3-NsbPi7JNOHE&preview_theme_id=160288931996&rctx=AgABQ2dZSW5JSEs1eVFTQmdqWW03N1pCZ8EDZm3PHbUqbC6P4SF3gE8',
     description: `
       <div>
         <h3 style="margin-bottom:4px;font-weight:600;color:#1a1a1a">Set Taladro Percutor 20V Total</h3>
